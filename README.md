@@ -16,3 +16,4 @@ Open `crypto-tracker.html` in any web browser.
 ## Data Source
 
 Prices are fetched from the [CoinGecko public API](https://www.coingecko.com/en/api) (`/simple/price` endpoint).
+## Tests - no tests yet
